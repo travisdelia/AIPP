@@ -1,0 +1,5 @@
+*.gb
+*.gb.ram
+*.ram
+__pycache__/
+secret
